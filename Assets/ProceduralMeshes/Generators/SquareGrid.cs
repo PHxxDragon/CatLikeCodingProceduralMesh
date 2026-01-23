@@ -7,6 +7,7 @@ namespace ProceduralMeshes.Generators
     {
         public void Execute<TMeshStream>(int i, TMeshStream stream) where TMeshStream : struct, IMeshStream
         {
+            
             var vertex = new Vertex();
             vertex.Normal.z = -1f;
             vertex.Tangent.xw = float2(1f, -1f);
