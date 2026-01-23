@@ -1,5 +1,6 @@
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
+using ProceduralMeshes.Streams;
 using Unity.Burst;
 using Unity.Collections;
 using Unity.Collections.LowLevel.Unsafe;
@@ -59,7 +60,7 @@ namespace ProceduralMeshes
         private NativeArray<Stream0> _stream0;
         
         [NativeDisableContainerSafetyRestriction]
-        private NativeArray<int3> _triangles;
+        private NativeArray<TriangleUInt16> _triangles;
         
         public void Setup(Mesh.MeshData meshData, Bounds bounds, int vertexCount, int indexCount)
         {
