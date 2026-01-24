@@ -80,7 +80,7 @@ namespace ProceduralMeshes
             meshData.SetVertexBufferParams(vertexCount, descriptor);
             descriptor.Dispose();
 
-            meshData.SetIndexBufferParams(indexCount, IndexFormat.UInt32);
+            meshData.SetIndexBufferParams(indexCount, IndexFormat.UInt16);
 			
             meshData.subMeshCount = 1;
             meshData.SetSubMesh(0, 
@@ -89,7 +89,7 @@ namespace ProceduralMeshes
             );
 
             _stream0 = meshData.GetVertexData<Stream0>();
-            _triangles = meshData.GetIndexData<int>().Reinterpret<int3>(4);
+            _triangles = meshData.GetIndexData<ushort>().Reinterpret<TriangleUInt16>(2);
         }
 
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
